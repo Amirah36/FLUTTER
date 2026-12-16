@@ -4,7 +4,7 @@
 - KONE Amirah
 - LEKADOU Charles Emmanuel
 
-**Groupe :** 2 — L3 MIAGE
+**Groupe :** 2 - L3 MIAGE
 
 ## Projet : Boutique
 
